@@ -1,0 +1,1 @@
+This method lists all the folders under the parent folder.
