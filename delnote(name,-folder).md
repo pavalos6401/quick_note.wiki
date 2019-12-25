@@ -1,0 +1,1 @@
+This method deletes the given note under the given folder if it exists. The folder is 'general' by default if none is specified.
