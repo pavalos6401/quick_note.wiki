@@ -1,0 +1,1 @@
+This method creates a new folder in the parent folder if the folder doesn't already exist.
