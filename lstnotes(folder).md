@@ -1,0 +1,1 @@
+This method lists all the notes in the given folder. If no folder is specified, then the default is 'general'.
