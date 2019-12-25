@@ -1,0 +1,1 @@
+This method deletes a specified folder. If none is given, then it does nothing to avoid deleting the parent folder.
