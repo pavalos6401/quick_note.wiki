@@ -1,0 +1,1 @@
+This method clears all the tasks in tasks.txt.
