@@ -1,1 +1,2 @@
-This method creates a new 'note' (.txt file) under the specified folder. If no folder is specified, then the default is 'general'.
+This method creates a new 'note' (.txt file) under the specified folder. If no folder is specified, then the default is 'general'. After this, the note is opened.
+If the note already exists, then it just opens it.
