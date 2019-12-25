@@ -1,0 +1,1 @@
+This method opens the tasks.txt file in 'general'.
