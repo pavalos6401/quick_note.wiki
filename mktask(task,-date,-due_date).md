@@ -1,0 +1,1 @@
+This method adds a new task to the tasks.txt file in the 'general' folder. The date and the due_date are set to the current date (yyyy-mm-dd) by default if they're not specified.
