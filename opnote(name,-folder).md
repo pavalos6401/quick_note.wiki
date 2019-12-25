@@ -1,0 +1,1 @@
+This opens the note with the given name and under the given folder if the note exists.
