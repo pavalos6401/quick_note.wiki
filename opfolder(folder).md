@@ -1,0 +1,1 @@
+This opens the given folder. If none is specified, then it opens the parent folder.
